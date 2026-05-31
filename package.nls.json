@@ -1,0 +1,20 @@
+{
+  "barrel.generate.error.incorrectbarrelname": "`Invalid barrel file name: \"{0}\". Please provide a name with an extension (for example: index.js).`",
+  "folder.error.incorrectFolder": "Could not find the folder. Please select a folder in the Explorer.",
+  "folder.error.folderIsNotFolder": "The selected resource is not a folder.",
+  "folder.error.accessDenied": "An error occurred while accessing the folder.",
+  "extension.error.general": "`Error: {0}`",
+  "extension.info.completion": "`Created/updated {0} barrel files in the folder \"{1}\"{2}.`",
+  "extension.info.subfolders": " and its subfolders",
+  "extension.description": "Creates a CommonJS barrel file for a folder",
+  "extension.name": "Barrel CommonJS Index Creator",
+  "extension.settings.title": "Barrel Generator Settings",
+  "extension.settings.includeSubfolders.description": "Include subfolders when generating barrel files.",
+  "extension.settings.rewriteBarrel.description": "Overwrite the existing barrel file if it already exists.",
+  "extension.settings.barrelName.description": "The name of the generated barrel file.",
+  "extension.settings.exportLineTemplate.description": "The template used to generate the export line for a file or folder.",
+  "extension.settings.barrelWrapperTemplate.description": "The wrapper template for the final content of the barrel file.",
+  "extension.settings.excludeFolders.description": "A list of folder names that the generator should completely ignore (for example: node_modules, dist, .git).",
+  "extension.command.barrelCommonJsIndex.create": "Create CommonJS-style barrel",
+  "extension.command.barrelCommonJsIndex.openSettings": "Extension Settings..."
+}

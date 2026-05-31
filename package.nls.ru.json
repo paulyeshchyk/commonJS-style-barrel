@@ -1,0 +1,20 @@
+{
+  "barrel.generate.error.incorrectbarrelname": "`Некорректное имя barrel-файла: \"{0}\". Укажите имя с расширением (например, index.js).`",
+  "folder.error.incorrectFolder": "Не удалось определить папку. Пожалуйста, выберите папку в проводнике.",
+  "folder.error.folderIsNotFolder": "Выбранный ресурс не является папкой.",
+  "folder.error.accessDenied": "Произошла ошибка при доступе к папке.",
+  "extension.error.general": "`Ошибка: {0}`",
+  "extension.info.completion": "`Создано/обновлено {0} barrel-файлов в папке \"{1}\"{2}.`",
+  "extension.info.subfolders": " и подпапках",
+  "extension.description": "Создаёт CommonJS barrel-файл для папки",
+  "extension.name": "Barrel CommonJS Index Creator",
+  "extension.settings.title": "Barrel Generator Settings",
+  "extension.settings.includeSubfolders.description": "Включать подпапки при генерации barrel-файлов.",
+  "extension.settings.rewriteBarrel.description": "Перезаписывать существующий barrel-файл, если он уже создан.",
+  "extension.settings.barrelName.description": "Имя генерируемого barrel-файла.",
+  "extension.settings.exportLineTemplate.description": "Шаблон для генерации строки экспорта файла или папки.",
+  "extension.settings.barrelWrapperTemplate.description": "Шаблон-обертка для финального содержимого barrel-файла.",
+  "extension.settings.excludeFolders.description": "Список имен папок, которые генератор должен полностью игнорировать (например: node_modules, dist, .git).",
+  "extension.command.barrelCommonJsIndex.create": "Создать CommonJS-style barrel",
+  "extension.command.barrelCommonJsIndex.openSettings": "Настройки расширения..."
+}

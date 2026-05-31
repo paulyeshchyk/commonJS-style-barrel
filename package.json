@@ -1,0 +1,100 @@
+{
+  "name": "barrel-commonjs-index-creator",
+  "displayName": "%extension.name%",
+  "description": "%extension.description%",
+  "version": "0.1.10",
+  "publisher": "paulyestchick",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "repository": {
+    "url": "https://github.com/paulyeshchyk/commonJS-style-barrel.git"
+  },
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "%extension.settings.title%",
+      "properties": {
+        "barrel-commonjs-index-creator.includeSubfolders": {
+          "type": "boolean",
+          "default": false,
+          "description": "%extension.settings.includeSubfolders.description%"
+        },
+        "barrel-commonjs-index-creator.rewriteBarrel": {
+          "type": "boolean",
+          "default": false,
+          "description": "%extension.settings.rewriteBarrel.description%"
+        },
+        "barrel-commonjs-index-creator.barrelName": {
+          "type": "string",
+          "default": "index.js",
+          "description": "%extension.settings.barrelName.description%"
+        },
+        "barrel-commonjs-index-creator.exportLineTemplate": {
+          "type": "string",
+          "default": "    ...require('./{name}'),",
+          "description": "%extension.settings.exportLineTemplate.description%"
+        },
+        "barrel-commonjs-index-creator.barrelWrapperTemplate": {
+          "type": "string",
+          "default": "module.exports = {\n{lines}\n};\n",
+          "description": "%extension.settings.barrelWrapperTemplate.description%"
+        },
+        "barrel-commonjs-index-creator.excludeFolders": {
+          "type": "array",
+          "default": ["node_modules"],
+          "description": "%extension.settings.excludeFolders.description%"
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "barrelCommonJsIndex.create",
+        "title": "%extension.command.barrelCommonJsIndex.create%"
+      },
+      {
+        "command": "barrelCommonJsIndex.openSettings",
+        "title": "%extension.command.barrelCommonJsIndex.openSettings%"
+      }
+    ],
+    "submenus": [
+      {
+        "id": "barrelCommonJsIndex.explorer.context.menu",
+        "label": "CommonJS-style barrel"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "submenu": "barrelCommonJsIndex.explorer.context.menu",
+          "group": "barrelCommonJsIndex.menu@1"
+        }
+      ],
+      "barrelCommonJsIndex.explorer.context.menu": [
+        {
+          "command": "barrelCommonJsIndex.create",
+          "when": "explorerResourceIsFolder",
+          "group": "navigation@1"
+        },
+        {
+          "command": "barrelCommonJsIndex.openSettings",
+          "group": "navigation@2"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "@types/vscode": "^1.74.0",
+    "typescript": "^5.3.0"
+  }
+}

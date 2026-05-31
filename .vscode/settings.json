@@ -1,0 +1,7 @@
+{
+  "files.exclude": {
+    "**\\node_modules": "explorerExcludedFiles",
+    "**\\out": "explorerExcludedFiles",
+    "**\\build": "explorerExcludedFiles"
+  }
+}

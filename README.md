@@ -1,1 +1,3 @@
 # commonJS-style-barrel
+
+`Barrel CommonJS Index Creator` is a useful VS Code extension that automates the creation and update of `CommonJS-style` barrel files (`module.exports`). It scans your selected directory, automatically collects files and subfolders, and bundles their exports into a single file like `index.js`. This saves your time and removes the need to write repetitive require lines manually.The extension is designed to be highly flexible and safe to use. You can easily customize the output file name and extension, set your own templates for export lines, and create a list of ignored folders (such as `node_modules` or `dist`) that the tool should skip during directory scanning.
